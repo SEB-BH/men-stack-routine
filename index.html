@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEN Stack Routine</title>
+<style>
+:root{--paper:#f7f8f4;--surface:#fff;--ink:#172821;--muted:#50645b;--line:#dce5de;--green:#00684a;--lime:#b4f36a;--light:#e8f5e9;--dark:#102a22;--code:#142c25;--amber:#fff4d9;--mono:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;--sans:Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--paper);font-family:var(--sans);color:var(--ink);font-size:16px;line-height:1.6}a{color:inherit}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #168c65;outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding:0 32px}.hero{background:var(--dark);color:#fff;padding:32px 0 48px;position:relative;overflow:hidden}.hero:after{content:'{ }';position:absolute;right:3%;bottom:-100px;font-family:var(--mono);font-size:330px;font-weight:700;line-height:1;color:#fff;opacity:.035;pointer-events:none}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:36px}.brand{display:flex;align-items:center;gap:11px;font-size:18px;font-weight:650;letter-spacing:-.5px}.leaf{width:26px;height:34px;flex:none}.express{font-weight:400;color:#e8f1ec}.plus{color:#8dac9c;font-weight:400}.mongo{color:var(--lime)}.toplink{border:1px solid #66877a;border-radius:7px;background:transparent;color:#fff;padding:8px 13px;font-size:13px}.eyebrow,.kicker{font:700 11px/1.4 var(--mono);letter-spacing:1.6px;text-transform:uppercase}.eyebrow{color:var(--lime);margin-bottom:12px}.hero h1{font-size:clamp(35px,6vw,66px);line-height:1.04;letter-spacing:-.055em;margin:0 0 18px;max-width:780px}.hero p{max-width:700px;color:#c9ddd2;margin:0;font-size:18px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}.chips span{border:1px solid #496b5b;color:#dcece3;padding:5px 10px;border-radius:5px;font:12px/1.5 var(--mono)}.quicknav{display:flex;gap:10px 22px;flex-wrap:wrap;padding:17px 0;border-bottom:1px solid var(--line);font-size:13px;font-weight:650;color:var(--green)}.quicknav a{text-decoration:none}.quicknav a:hover{text-decoration:underline}main{padding-bottom:50px}section{margin-top:42px}.section-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:17px}.section-no{font:700 13px/1 var(--mono);color:var(--green);border:1px solid #b6cebd;background:#eef5ee;border-radius:5px;padding:9px;margin-top:3px}.section-head h2{font-size:clamp(24px,4vw,32px);line-height:1.15;letter-spacing:-.035em;margin:0 0 5px}.section-head p{margin:0;color:var(--muted);font-size:14px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.role{padding:17px 18px}.role .kicker{color:var(--green);margin-bottom:8px}.role h3{margin:0 0 4px;font-size:17px;letter-spacing:-.03em}.role p{margin:0;font-size:14px;color:var(--muted)}code{font-family:var(--mono);font-size:.88em;background:#eaf0eb;color:#164c36;border-radius:4px;padding:2px 4px;overflow-wrap:anywhere}pre{background:var(--code);color:#ecf5ee;padding:18px 20px;margin:0;font:13px/1.75 var(--mono);overflow:auto;tab-size:2}pre code{background:none;color:inherit;padding:0;font:inherit;overflow-wrap:normal}.comment{color:#91b3a2}.str{color:#c0ef91}.fn{color:#9ed9ff}.code-title{background:#e9f0e9;color:#335344;padding:8px 15px;font:700 12px/1.5 var(--mono);border-bottom:1px solid var(--line)}.tree{min-height:100%}.tree pre{background:#f0f5ef;color:#234635;height:100%;font-size:14px}.tree .comment{color:#597669}.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;align-items:center;padding:18px;background:#eef5ee;border:1px solid var(--line);border-radius:10px;margin-top:12px}.flow-item{text-align:center;position:relative;font-size:13px;font-weight:700;line-height:1.35}.flow-item:not(:last-child):after{content:'→';position:absolute;right:-14px;top:50%;transform:translateY(-50%);color:#52936f}.flow-item small{display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:4px}.note{background:var(--light);border-left:4px solid #12955e;padding:13px 17px;border-radius:0 8px 8px 0;margin-top:14px;font-size:14px}.note p{margin:0}.routine{display:grid;gap:10px}.step{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:17px 19px;align-items:start}.stepnum{display:grid;place-items:center;width:36px;height:36px;background:var(--dark);color:var(--lime);font:700 15px/1 var(--mono);border-radius:8px}.step h3{font-size:17px;line-height:1.35;margin:0 0 5px;letter-spacing:-.02em}.step p{margin:0;color:var(--muted);font-size:14px}.step .test{margin-top:8px;color:var(--green);font-size:13px;font-weight:650}.step .mini{display:inline-block;background:#edf3ed;border-radius:4px;padding:2px 7px;margin:0 0 6px;color:var(--green);font:700 10px/1.6 var(--mono);letter-spacing:.5px;text-transform:uppercase}.branches{margin-top:14px}.branch{padding:18px 19px}.branch h3{margin:0 0 7px;font-size:16px}.branch p{font-size:14px;margin:0;color:var(--muted)}.branch .result{display:block;margin-top:12px;color:var(--green);font:700 12px/1.5 var(--mono)}.scrolltable{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;min-width:830px;text-align:left}th{background:var(--dark);color:#e4f2e8;padding:12px 12px;font-size:11px;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap}td{padding:12px;border-bottom:1px solid var(--line);vertical-align:middle}tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f7faf7}td:first-child{font-weight:700}td code{white-space:nowrap;font-size:12px;padding:0;background:none}.method{display:inline-block;min-width:58px;text-align:center;padding:4px 6px;border-radius:4px;font:700 11px/1.2 var(--mono)}.get{background:#e2f4ea;color:#145e3c}.post{background:#dceafc;color:#204f90}.put{background:#fff1ca;color:#815b00}.delete{background:#f9e4e3;color:#9b3435}.caption{font-size:12px;color:var(--muted);margin:9px 2px 0}.form-note{margin-top:12px;padding:15px 18px;background:var(--amber);border-radius:8px;color:#624b18;font-size:13px}.form-note p{margin:0 0 6px}.form-note p:last-child{margin:0}.example-intro{font-size:14px;color:var(--muted);margin:0 0 13px}.code-card{margin-bottom:12px}.code-card:last-child{margin-bottom:0}.code-card .explain{margin:0;padding:10px 15px;font-size:13px;color:var(--muted)}.example-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.rules{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;padding:9px 19px}.rule{padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}.rule:nth-last-child(-n+2){border-bottom:0}.rule strong{display:block;margin-bottom:2px}.rule span{color:var(--muted)}.checkpanel{padding:19px 22px}.checktop{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}.checktop h3{margin:0;font-size:17px}.checktools{display:flex;align-items:center;gap:12px}.checkcount{font:700 12px/1.4 var(--mono);color:var(--green)}.reset{border:1px solid #b7cabc;background:#fff;color:var(--green);font-size:12px;font-weight:650;padding:6px 10px;border-radius:5px}.checkgrid{display:grid;grid-template-columns:1fr 1fr;gap:2px 25px}.checkrow{display:flex;align-items:flex-start;gap:10px;padding:7px 0;font-size:14px;cursor:pointer}.checkrow input{width:17px;height:17px;accent-color:var(--green);margin:3px 0 0;flex:none}.checkrow:has(input:checked) span{color:var(--muted);text-decoration:line-through}.bottom{margin-top:24px;padding:20px 24px;background:var(--dark);color:#fff;border-radius:10px;text-align:center;font-size:18px;font-weight:650;letter-spacing:-.02em}.bottom span{color:var(--lime)}footer{border-top:1px solid var(--line);padding:20px 0 30px;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.mobile-only{display:none}@media(max-width:760px){.wrap{padding:0 18px}.hero{padding:23px 0 35px}.topbar{margin-bottom:25px}.two,.three,.example-cols,.rules,.checkgrid{grid-template-columns:1fr}.rules .rule:nth-last-child(2){border-bottom:1px solid var(--line)}.flow{grid-template-columns:1fr;gap:22px}.flow-item:not(:last-child):after{content:'↓';right:auto;left:50%;top:auto;bottom:-22px;transform:translateX(-50%)}.step{padding:14px;gap:10px;grid-template-columns:34px 1fr}.stepnum{width:32px;height:32px}.mobile-only{display:block}section{margin-top:32px}.hero p{font-size:16px}}@media print{@page{margin:12mm;size:auto}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{background:#fff;font-size:11px}.wrap{max-width:none;padding:0}.hero{padding:14px 16px 18px}.topbar{margin-bottom:12px}.hero h1{font-size:34px}.hero p{font-size:12px}.chips{margin-top:10px}.quicknav,.toplink,.reset,.checkcount,.mobile-only{display:none}section{margin-top:20px}.section-head{margin-bottom:9px}.section-head h2{font-size:21px}.section-head p,.role p,.step p,.branch p,.rule,.checkrow{font-size:11px}.role,.branch,.step{padding:9px 12px}.step h3{font-size:13px}.step .test{font-size:10px}.stepnum{width:26px;height:26px;font-size:11px}.step{grid-template-columns:26px 1fr;gap:9px}.routine{gap:5px}.two,.three,.example-cols,.rules,.checkgrid{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.flow{grid-template-columns:repeat(5,1fr);padding:10px}.flow-item{font-size:10px}.flow-item small{font-size:9px}.flow-item:not(:last-child):after{content:'→';right:-14px;left:auto;top:50%;bottom:auto;transform:translateY(-50%)}.panel,.step,.note,.form-note,.flow,.bottom,.rule{break-inside:avoid}.section-head{break-after:avoid}.scrolltable{overflow:visible}table{min-width:0;font-size:9px}th,td{padding:6px 4px}td code{font-size:9px}.method{font-size:9px;min-width:35px}pre,.tree pre{font-size:10px;padding:10px;white-space:pre-wrap}.note,.form-note,.caption,.example-intro,.code-card .explain{font-size:10px}.bottom{font-size:13px;padding:11px;margin-top:12px}footer{padding:10px 0}main{padding-bottom:10px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="topbar"><div class="brand"><span class="express">express</span><span class="plus">+</span><svg class="leaf" viewBox="0 0 26 34" aria-hidden="true"><path fill="#b4f36a" d="M13 1C12 8 2 13 3 23c1 5 5 8 10 10 5-2 10-6 10-13C23 12 15 6 13 1Z"/><path d="M13 9v25" stroke="#102a22" stroke-width="1.4"/></svg><span class="mongo">MongoDB</span></div>
+<!-- <button class="toplink" type="button" onclick="window.print()">Print reference ↗</button> -->
+</div>
+<!-- <div class="eyebrow">Developer field guide / CRUD</div> -->
+<h1>MEN Stack Routine</h1>
+<!-- <p>A repeatable routine for adding a route or features to an Express app.</p> -->
+<!-- <div class="chips"><span>C · Create</span><span>R · Read</span><span>U · Update</span><span>D · Delete</span></div>
+</div> -->
+</header>
+<div class="wrap"><nav class="quicknav" aria-label="Page sections"><a href="#structure">01 Project structure</a><a href="#routine">02 Feature routine</a><a href="#routes">03 Route chart</a>
+  <!-- <a href="#example">04 Example</a> -->
+  <!-- <a href="#rules">05 Rules</a><a href="#checklist">06 Checklist</a> -->
+</nav>
+<main>
+<section id="structure"><div class="section-head"><span class="section-no">01</span><div><h2>Project Structure</h2><p>Example resource: fruits. Use the same pattern for other resources, such as products or listings.</p></div></div>
+<div class="two"><div class="panel tree"><div class="code-title">Project structure</div><pre><code>my-app/
+├── server.js
+├── models/
+│   ├── user.js
+│   └── fruit.js
+├── controllers/
+│   ├── auth.js
+│   └── fruits.js
+├── views/
+│   ├── auth
+│   │   ├── sign-up.ejs
+│   │   └── sign-in.ejs
+│   └── fruits/
+│       ├── index.ejs
+│       ├── new.ejs
+│       ├── show.ejs
+│       └── edit.ejs
+└── public/
+    └── style.css</code></pre></div>
+<!--     
+<div class="three" style="grid-template-columns:1fr;gap:8px"><div class="panel role"><div class="kicker">server.js</div><h3>Where does the request go?</h3><p>Defines the HTTP method, URL and controller function for each route.</p></div><div class="panel role"><div class="kicker">controllers/fruits.js</div><h3>What should happen?</h3><p>Contains functions that handle requests, work with data and send responses.</p></div><div class="panel role"><div class="kicker">models/fruit.js</div><h3>What does our data look like?</h3><p>Defines the Mongoose schema and model used to work with MongoDB.</p></div><div class="panel role"><div class="kicker">views/fruits/</div><h3>What does the user see?</h3><p>Contains EJS pages that display information and collect input.</p></div></div></div> -->
+
+<section id="routine"><div class="section-head"><span class="section-no">02</span><div><h2>The feature-building routine.</h2><p>Follow the same steps every time and test before moving to the next.</p></div></div>
+
+  <div class="flow" aria-label="Example request and response flow for a page using database data"><div class="flow-item">Browser<small>Sends request</small></div><div class="flow-item">server.js<small>Matches route</small></div><div class="flow-item">controller/fruits.js<small>Runs function</small></div><div class="flow-item">Database (via Fruit model)<small>Gets or changes data</small></div><div class="flow-item">Controller function → browser<small>Renders or redirects</small></div></div><div class="note"><p><strong>Not every request needs the database.</strong> A New page can simply display a blank form. The controller that receives the form submission saves the data.</p></div></section>
+
+<div class="routine">
+<article class="panel step"><div class="stepnum">1</div><div><h3>Decide what the feature should do:</h3>
+  <ul>
+    <li>Show an EJS page</li>
+    <li>Manipulate the database</li>
+    <li>Combination of both</li>
+  </ul>
+  <!-- <p>Choose the HTTP method, URL and controller function name from the route chart. Decide whether the feature displays a page or changes data. Check whether the existing model has the fields you need.</p> -->
+  <!-- <div class="test">View all fruits → GET /fruits → fruitsCtrl.index</div></div> -->
+</article>
+
+<article class="panel step"><div class="stepnum">2</div><div><span class="mini">Skeleton page first</span><h3>Create the basic EJS page (if needed).</h3>
+    <ul>
+    <li>C: <code>new.ejs</code></li>
+    <li>R: <code>index.ejs</code></li>
+    <li>R: <code>show.ejs</code></li>
+    <li>U: <code>edit.ejs</code></li>
+    <li>D: button on <code>show.ejs</code></li>
+  </ul>
+  <!-- <p>Inside <code>views/&lt;resource-name&gt;/</code>, create the appropriate EJS file with HTML boilerplate and a heading. No loops, dynamic values or complex forms yet. If the feature only changes data, skip creating a new view.</p> -->
+</div></article>
+<article class="panel step"><div class="stepnum">3</div><div><h3>Create and export the controller function.</h3>
+  <p>Start with just rendering the page or <code>res.send('a success message')</code></p>
+  <ul>
+    <li>C: new <code>render</code></li>
+    <li>C: create</li>
+    <li>R: index <code>render</code></li>
+    <li>R: show <code>render</code></li>
+    <li>U: edit <code>render</code></li>
+    <li>U: update</li>
+    <li>D: deleteFruit</li>
+  </ul>
+  
+  <!-- <p>In the controller file, define a function with <code>req</code> and <code>res</code> parameters. Start with a simple <code>res.render()</code> for a page or temporary <code>res.send()</code> for a data-changing action. Add the function to <code>module.exports</code>.</p> -->
+
+  
+  <div class="two branches">
+    <div class="panel branch"><h3>Displaying a page?</h3>
+      <!-- <p>Start with an EJS skeleton. Create the controller and route, render the page, then add the data and finish the view.</p> -->
+      <span class="result">Ends with res.render(...)</span></div>
+    <div class="panel branch"><h3>Changing data?</h3>
+      <!-- <p>Usually no new EJS file. Connect a form or test with Postman, implement the controller action, then send the user to an existing page.</p> -->
+      <span class="result">Usually ends with res.redirect(...)</span></div>
+  </div>
+</div></article>
+
+<article class="panel step"><div class="stepnum">4</div><div><h3>Register the route in server.js.</h3>
+  
+  <p>Import the controller at the top of the server file if it is not already imported. <br><code>const fruitCtrl = require('./controllers/fruits')</code></p>
+  <br />
+  <p>Add the route, such as <code>app.get('/fruits', fruitsCtrl.index)</code>.</p>
+  <!-- <div class="test">Test: Visit the URL for a GET route, or send the correct method with a form or Postman. Confirm your basic response works.</div></div> -->
+</article>
+
+<article class="panel step"><div class="stepnum">5</div><div><h3>Add the real controller logic.</h3>
+
+    <ul>
+    <li>C (create): <code>Fruit.create(req.body)</code></li>
+    <li>R (index): <code>Fruit.find({})</code></li>
+    <li>R (show): <code>Fruit.findyById(req.params.fruitId)</code></li>
+    <li>U (update): <code>Fruit.findyByIdAndUpdate(req.params.fruitId, req.body)</code></li>
+    <li>D (deleteFruit): <code>Fruit.findByIdAndDelete(req.params.fruitId)</code></li>
+  </ul>
+  
+  <!-- <p>If needed, import the model in the controller and use the appropriate Mongoose method. Read values from <code>req.params</code> or <code>req.body</code> as required. Wait for the database operation to finish, then render with data or redirect. Handle errors.</p> -->
+  
+  <!-- <div class="test">Test: Check the retrieved data in the terminal or verify the change in MongoDB.</div></div> -->
+
+</article>
+
+
+<article class="panel step"><div class="stepnum">6</div><div><h3>Finish the EJS if necessary.</h3>
+  <p>Add forms, loop through the array of returned fruits, display details, etc.</p>
+
+    <div class="test">Don't forget you might need to send the fruit object or fruits array to the ejs page with the locals object: <code>res.render('show.ejs', {foundFruit: fruit})</code></div></div>
+
+  <!-- <p>Add EJS expressions, loops or form inputs to the basic page. Add any links or buttons on existing pages that allow users to reach the feature. For actions, make sure the form sends the correct method and URL.</p><div class="test">Test: Use the feature from the browser, not just by typing URLs.</div></div> -->
+</article>
+<!-- <article class="panel step"><div class="stepnum">7</div><div><h3>Test the complete feature.</h3><p>Confirm the correct page appears, the intended data is displayed or changed, and the user ends up in the right place. Check the browser and terminal for errors before starting another feature.</p></div></article> -->
+</div>
+
+</section>
+<section id="routes"><div class="section-head"><span class="section-no">03</span><div><h2>The CRUD route chart.</h2><p>Replace fruits with the name of your resource. These are the seven common routes for a CRUD application.</p></div></div>
+<div class="panel scrolltable"><table><thead><tr><th scope="col">Action</th><th scope="col">Method</th><th scope="col">URL</th><th scope="col">Controller</th><th scope="col">Mongoose</th><th scope="col">Response</th></tr></thead><tbody>
+<tr><td>Index<br><small>View all</small></td><td><span class="method get">GET</span></td><td><code>/fruits</code></td><td><code>index</code></td><td><code>Fruit.find()</code></td><td>Render <code>index.ejs</code></td></tr>
+<tr><td>New<br><small>Blank form</small></td><td><span class="method get">GET</span></td><td><code>/fruits/new</code></td><td><code>newFruit</code></td><td>None</td><td>Render <code>new.ejs</code></td></tr>
+<tr><td>Create<br><small>Save new</small></td><td><span class="method post">POST</span></td><td><code>/fruits</code></td><td><code>create</code></td><td><code>Fruit.create()</code></td><td>Redirect to Index</td></tr>
+<tr><td>Show<br><small>View one</small></td><td><span class="method get">GET</span></td><td><code>/fruits/:id</code></td><td><code>show</code></td><td><code>Fruit.findById()</code></td><td>Render <code>show.ejs</code></td></tr>
+<tr><td>Edit<br><small>Filled form</small></td><td><span class="method get">GET</span></td><td><code>/fruits/:id/edit</code></td><td><code>edit</code></td><td><code>Fruit.findById()</code></td><td>Render <code>edit.ejs</code></td></tr>
+<tr><td>Update<br><small>Save changes</small></td><td><span class="method put">PUT</span></td><td><code>/fruits/:id</code></td><td><code>update</code></td><td><code>Fruit.findByIdAndUpdate()</code></td><td>Redirect to Show</td></tr>
+<tr><td>Delete<br><small>Remove one</small></td><td><span class="method delete">DELETE</span></td><td><code>/fruits/:id</code></td><td><code>deleteFruit</code></td><td><code>Fruit.findByIdAndDelete()</code></td><td>Redirect to Index</td></tr>
+</tbody></table></div>
+<!-- <p class="caption">Controller names and redirect destinations are conventions for this guide. Mongoose calls above show method names; pass the required ID and data in your actual code.</p> -->
+<p class="caption mobile-only">Scroll the table horizontally to see all columns.</p>
+<div class="form-note"><p><strong>Route order matters:</strong> In server.js, register <code>GET /fruits/new</code> before <code>GET /fruits/:id</code> so Express does not treat <code>new</code> as an ID.</p><p><strong>HTML forms:</strong> Use <code>method="POST"</code> and method-override for PUT and DELETE, assuming <code>app.use(methodOverride('_method'))</code> is configured. Example: <code>action="/fruits/&lt;%= fruit._id %&gt;?_method=DELETE"</code>. For POST form data, configure <code>express.urlencoded()</code> before the routes.</p></div></section>
+<!-- 
+
+<section id="example"><div class="section-head"><span class="section-no">04</span><div><h2>Example: Add the Index feature.</h2><p>Build the page first, then connect the route, then give the page something to display.</p></div></div>
+<div class="example-cols"><div><div class="panel code-card"><div class="code-title">1 · views/fruits/index.ejs</div><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Fruits&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;All Fruits&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><p class="explain">Create a page with a heading before adding data.</p></div><div class="panel code-card"><div class="code-title">2 · controllers/fruits.js</div><pre><code>function <span class="fn">index</span>(req, res) {
+  res.render(<span class="str">'fruits/index.ejs'</span>);
+}
+
+module.exports = {
+  index,
+};</code></pre><p class="explain">Export the function. Keep any other existing exports.</p></div><div class="panel code-card"><div class="code-title">3 · server.js</div><pre><code>const fruitsCtrl = require(
+  <span class="str">'./controllers/fruits.js'</span>
+);
+
+app.get(<span class="str">'/fruits'</span>, fruitsCtrl.index);</code></pre><p class="explain">Import once and register the route before the catch-all route, if you have one.</p></div><div class="note"><p><strong>Checkpoint:</strong> Visit <code>/fruits</code>. Do you see “All Fruits”? If yes, your view, controller and route are connected.</p></div></div>
+<div><div class="panel code-card"><div class="code-title">4 · controllers/fruits.js (update)</div><pre><code>const Fruit = require(<span class="str">'../models/fruit.js'</span>);
+
+function <span class="fn">index</span>(req, res, next) {
+  Fruit.find()
+    .then((fruits) =&gt; {
+      res.render(<span class="str">'fruits/index.ejs'</span>, {
+        fruits: fruits,
+      });
+    })
+    .catch(next);
+}
+
+module.exports = {
+  index,
+};</code></pre><p class="explain">Retrieve the fruits, then pass them to EJS. If the query fails, <code>next</code> passes the error to Express.</p></div><div class="panel code-card"><div class="code-title">5 · views/fruits/index.ejs (add inside body)</div><pre><code>&lt;ul&gt;
+  &lt;% fruits.forEach((fruit) =&gt; { %&gt;
+    &lt;li&gt;&lt;%= fruit.name %&gt;&lt;/li&gt;
+  &lt;% }) %&gt;
+&lt;/ul&gt;</code></pre><p class="explain">The view can now display the data sent by the controller.</p></div><div class="note"><p><strong>Checkpoint:</strong> Refresh the page. You should see one list item per fruit in the database. Try it with an empty collection, too.</p></div></div></div>
+<p class="caption">These are snippets for an existing Express app with EJS, Mongoose and a working database connection. The example uses promises; the same routine works with async/await.</p></section>
+<section id="rules"><div class="section-head"><span class="section-no">05</span><div><h2>Rules to keep close.</h2><p>Small habits that prevent the most common mistakes.</p></div></div><div class="panel rules">
+<div class="rule"><strong>One route, one job.</strong><span>Displaying a form and saving a form are two separate routes.</span></div>
+<div class="rule"><strong>Keep the server file simple.</strong><span>Register routes there; put their logic in the controller.</span></div>
+<div class="rule"><strong>Use the ID from the URL.</strong><span><code>:id</code> is available as <code>req.params.id</code>. The actual URL contains the document's ID.</span></div>
+<div class="rule"><strong>Use form names for submitted data.</strong><span>Inputs need a <code>name</code>. Submitted POST form values become available in <code>req.body</code> when middleware is set up.</span></div>
+<div class="rule"><strong>Render a view. Redirect to a URL.</strong><span><code>res.render('fruits/show.ejs')</code> uses an EJS file; <code>res.redirect('/fruits')</code> sends the browser to a route.</span></div>
+<div class="rule"><strong>Match your EJS variable names.</strong><span>If the controller passes <code>fruits</code>, the EJS view must use <code>fruits</code>.</span></div>
+<div class="rule"><strong>Reuse the model.</strong><span>All fruit routes use the same Fruit model. Only change the schema if new data needs to be stored.</span></div>
+<div class="rule"><strong>Send one response per request.</strong><span>Wait for database work to finish. Render, redirect or send an error; do not send multiple responses.</span></div>
+</div></section> -->
+
+
+
+<!-- <section id="checklist"><div class="section-head"><span class="section-no">04</span><div><h2>Before starting the next feature.</h2><p>Use this checklist for each new feature. Skip steps that do not apply.</p></div></div>
+<div class="panel checkpanel"><div class="checktop"><h3>Feature checklist</h3><div class="checktools"><span class="checkcount" id="count" aria-live="polite">0 / 10 checked</span><button class="reset" id="reset" type="button">Reset checklist</button></div></div><div class="checkgrid" id="checks">
+<label class="checkrow"><input type="checkbox"><span>Method and URL identified</span></label>
+<label class="checkrow"><input type="checkbox"><span>Model and fields identified (if needed)</span></label>
+<label class="checkrow"><input type="checkbox"><span>EJS skeleton created (if needed)</span></label>
+<label class="checkrow"><input type="checkbox"><span>Controller function defined and exported</span></label>
+<label class="checkrow"><input type="checkbox"><span>Controller imported and route registered</span></label>
+<label class="checkrow"><input type="checkbox"><span>Basic response tested</span></label>
+<label class="checkrow"><input type="checkbox"><span>Database logic added (if needed)</span></label>
+<label class="checkrow"><input type="checkbox"><span>Page, links or forms updated</span></label>
+<label class="checkrow"><input type="checkbox"><span>Complete feature tested in browser</span></label>
+<label class="checkrow"><input type="checkbox"><span>Terminal and browser checked for errors</span></label>
+</div></div> -->
+
+
+
+<!-- <div class="bottom">Build it small. <span>Test it early.</span> Then make it do more.</div> -->
+</section>
+</main></div><footer><div class="wrap footer-inner"><span>MEN Stack App Guide</span>
+  <!-- <span>Models · Controllers · Views</span> -->
+</div></footer>
+<script>
+const checks = Array.from(document.querySelectorAll('#checks input'));
+const count = document.querySelector('#count');
+function updateCount() {
+  count.textContent = `${checks.filter(check => check.checked).length} / ${checks.length} checked`;
+}
+checks.forEach(check => check.addEventListener('change', updateCount));
+document.querySelector('#reset').addEventListener('click', () => {
+  checks.forEach(check => { check.checked = false; });
+  updateCount();
+});
+updateCount();
+</script>
+</body></html>
